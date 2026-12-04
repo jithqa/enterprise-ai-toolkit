@@ -1,5 +1,5 @@
 # NSE swing scan — data as of 2026-12-03
-Generated 2026-12-03 15:53 UTC. Universe: 501 symbols (https://archives.nseindia.com/content/indices/ind_nifty500list.csv); price data for 500. Delivery %: loaded.
+Generated 2026-12-04 21:29 UTC. Universe: 501 symbols (https://archives.nseindia.com/content/indices/ind_nifty500list.csv); price data for 500. Delivery %: loaded.
 
 Nifty 50 25648 vs 50 EMA 24446 (2026-12-03) — **MARKET FILTER ON: new longs allowed**
 
@@ -15,7 +15,7 @@ Nifty 50 25648 vs 50 EMA 24446 (2026-12-03) — **MARKET FILTER ON: new longs al
 | AUROPHARMA | 1878.4 | Breakout + RSI breakout | 64.9 | 1.26 | 57.0 | 1883.76 | 1803.04 | 2045.19 | 4.3 | 2.34 | 285.9 |
 | KAJARIACER | 1249.1 | Breakout | 64.9 | 1.73 | 74.1 | 1258.21 | 1227.1 | 1320.43 | 2.5 | 2.59 | 44.2 |
 | DRREDDY | 1405.0 | RSI breakout | 63.8 | 1.52 | 54.9 | 1407.81 | 1355.26 | 1512.92 | 3.7 | 1.96 | 234.5 |
-| GAIL | 189.96 | RSI breakout | 60.5 | 1.09 | 68.3 | 191.28 | 185.1 | 203.64 | 3.2 | 2.19 | 214.9 |
+| GAIL | 189.96 | RSI breakout | 60.5 | 1.09 | 68.3 | 191.28 | 185.1 | 203.64 | 3.2 | 2.19 | 215.0 |
 
 ## Watchlist (approaching setup)
 | Symbol | Price | RSI14 | Vol_x20d | Note |
