@@ -1,19 +1,23 @@
-# NSE swing scan — data as of 2026-12-14
-Generated 2026-12-14 04:24 UTC. Universe: 500 symbols (https://archives.nseindia.com/content/indices/ind_nifty500list.csv); price data for 499. Delivery %: unavailable (NSE download blocked).
+# NSE swing scan — data as of 2026-12-15
+Generated 2026-12-15 10:49 UTC. Universe: 500 symbols (https://archives.nseindia.com/content/indices/ind_nifty500list.csv); price data for 499. Delivery %: unavailable (NSE download blocked).
 
-Nifty 50 25918 vs 50 EMA 24794 (2026-12-14) — **MARKET FILTER ON: new longs allowed**
+Nifty 50 25901 vs 50 EMA 24838 (2026-12-15) — **MARKET FILTER ON: new longs allowed**
 
 ## Candidates (ranked)
 | Symbol | Price | Setup | RSI14 | Vol_x20d | Deliv_% | Entry | Stop | Target_1to2 | Risk_% | ATR_% | AvgVal_Cr |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| TATACOMM | 1812.2 | Pullback + RSI breakout | 61.3 | 1.58 |  | 1820.93 | 1712.45 | 2037.9 | 6.0 | 2.64 | 41.3 |
-| SUNPHARMA | 1968.0 | RSI breakout | 63.2 | 1.03 |  | 1999.79 | 1927.77 | 2143.83 | 3.6 | 2.16 | 375.1 |
+| MPHASIS | 2524.8 | Pullback | 55.8 | 3.75 |  | 2537.77 | 2390.1 | 2833.11 | 5.8 | 3.5 | 264.8 |
+| GRANULES | 864.9 | Breakout + Pullback + RSI breakout | 61.4 | 1.86 |  | 870.64 | 816.47 | 978.97 | 6.2 | 2.88 | 104.1 |
+| CHOICEIN | 778.1 | RSI breakout | 65.0 | 2.29 |  | 785.97 | 766.86 | 824.19 | 2.4 | 2.04 | 56.6 |
+| BAJAJ-AUTO | 10763.0 | Pullback | 57.6 | 1.33 |  | 10932.82 | 10157.0 | 12484.46 | 7.1 | 2.58 | 471.9 |
+| TECHM | 958.35 | RSI breakout | 61.3 | 1.72 |  | 980.86 | 936.35 | 1069.87 | 4.5 | 2.86 | 519.6 |
+| BALKRISIND | 2402.3 | RSI breakout | 60.1 | 1.2 |  | 2455.9 | 2329.43 | 2708.84 | 5.1 | 2.72 | 30.8 |
 
 ## Watchlist (approaching setup)
 | Symbol | Price | RSI14 | Vol_x20d | Note |
 |---|---|---|---|---|
-| GROWW | 236.2 | 65.0 | 0.19 | 2.8% below 20d high 242.88 |
-| MINDACORP | 752.95 | 64.9 | 0.87 | 1.3% below 20d high 762.85 |
-| ASTERDM | 808.5 | 64.9 | 0.27 | -0.7% below 20d high 802.80 |
-| AUROPHARMA | 1920.9 | 64.5 | 0.1 | 1.8% below 20d high 1956.40 |
-| INDIGO | 5776.5 | 64.5 | 0.23 | 0.8% below 20d high 5820.00 |
+| RBLBANK | 416.5 | 64.6 | 0.7 | 2.3% below 20d high 425.90 |
+| INDIGO | 5793.0 | 64.3 | 0.96 | 0.5% below 20d high 5822.00 |
+| AUROPHARMA | 1917.1 | 64.1 | 0.59 | 2.0% below 20d high 1956.40 |
+| ENRIN | 3410.0 | 63.9 | 0.38 | 2.0% below 20d high 3479.00 |
+| NAUKRI | 1300.0 | 63.8 | 0.95 | 0.5% below 20d high 1306.40 |
