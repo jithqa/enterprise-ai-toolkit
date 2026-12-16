@@ -1,0 +1,4 @@
+Symbol,Price,Setup,RSI14,Vol_x20d,Deliv_%,Entry,Stop,Target_1to2,Risk_%,ATR_%,AvgVal_Cr,Date
+SIEMENS,3762.0,Pullback + RSI breakout,60.1,2.63,,3832.55,3604.42,4288.8,6.0,2.5,78.8,2026-12-16
+BELRISE,242.73,RSI breakout,60.9,2.3,,251.77,236.45,282.41,6.1,2.98,71.4,2026-12-16
+HINDPETRO,398.05,RSI breakout,61.6,1.15,,400.85,387.0,428.56,3.5,2.39,157.8,2026-12-16
