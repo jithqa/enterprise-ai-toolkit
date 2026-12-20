@@ -1,5 +1,5 @@
 # NSE swing scan — data as of 2026-12-18
-Generated 2026-12-19 17:38 UTC. Universe: 500 symbols (https://archives.nseindia.com/content/indices/ind_nifty500list.csv); price data for 499. Delivery %: loaded.
+Generated 2026-12-20 17:46 UTC. Universe: 500 symbols (https://archives.nseindia.com/content/indices/ind_nifty500list.csv); price data for 498. Delivery %: loaded.
 
 Nifty 50 25729 vs 50 EMA 24934 (2026-12-18) — **MARKET FILTER ON: new longs allowed**
 
