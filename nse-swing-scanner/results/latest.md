@@ -1,27 +1,22 @@
-# NSE swing scan — data as of 2026-12-18
-Generated 2026-12-21 21:41 UTC. Universe: 500 symbols (https://archives.nseindia.com/content/indices/ind_nifty500list.csv); price data for 498. Delivery %: loaded.
+# NSE swing scan — data as of 2026-12-21
+Generated 2026-12-22 19:55 UTC. Universe: 500 symbols (https://archives.nseindia.com/content/indices/ind_nifty500list.csv); price data for 499. Delivery %: loaded.
 
-Nifty 50 25729 vs 50 EMA 24934 (2026-12-18) — **MARKET FILTER ON: new longs allowed**
+Nifty 50 25563 vs 50 EMA 24958 (2026-12-21) — **MARKET FILTER ON: new longs allowed**
 
 ## Candidates (ranked)
 | Symbol | Price | Setup | RSI14 | Vol_x20d | Deliv_% | Entry | Stop | Target_1to2 | Risk_% | ATR_% | AvgVal_Cr |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| GRANULES | 872.05 | Breakout + Pullback + RSI breakout | 61.7 | 3.64 | 46.6 | 905.81 | 819.07 | 1079.29 | 9.6 | 3.03 | 110.4 |
-| CEMPRO | 1392.8 | Pullback + RSI breakout | 62.8 | 5.27 | 42.9 | 1410.82 | 1264.36 | 1703.74 | 10.4 | 3.9 | 34.2 |
-| PTCIL | 26570.0 | RSI breakout | 60.8 | 2.23 | 53.4 | 26778.45 | 24962.7 | 30409.95 | 6.8 | 4.04 | 105.3 |
-| INDIGO | 5582.0 | Pullback | 51.1 | 2.4 | 40.6 | 5616.71 | 5339.43 | 6171.26 | 4.9 | 2.49 | 454.6 |
-| HINDPETRO | 393.0 | Pullback | 58.0 | 1.59 | 65.0 | 397.94 | 371.49 | 450.83 | 6.6 | 2.51 | 168.7 |
-| ABBOTINDIA | 27120.0 | Pullback | 51.0 | 2.16 | 51.6 | 27379.65 | 26355.0 | 29428.95 | 3.7 | 2.36 | 18.6 |
-| NETWEB | 4511.2 | RSI breakout | 60.6 | 1.87 | 25.0 | 4597.18 | 4388.66 | 5014.22 | 4.5 | 3.38 | 305.3 |
-| APARINDS | 16113.0 | Pullback + RSI breakout | 60.1 | 1.24 | 53.0 | 16145.23 | 14630.0 | 19175.69 | 9.4 | 3.99 | 267.6 |
-| KPIL | 1340.9 | Pullback | 55.8 | 1.07 | 63.2 | 1348.69 | 1269.1 | 1507.87 | 5.9 | 2.73 | 17.3 |
-| INDIANB | 927.35 | Pullback | 54.6 | 1.13 | 48.8 | 929.2 | 887.6 | 1012.4 | 4.5 | 2.55 | 153.9 |
+| ENGINERSIN | 325.65 | Breakout + RSI breakout | 63.6 | 3.45 | 42.4 | 332.56 | 296.63 | 404.42 | 10.8 | 3.94 | 103.0 |
+| HDFCAMC | 2729.4 | RSI breakout | 60.3 | 1.32 | 52.1 | 2765.02 | 2641.26 | 3012.55 | 4.5 | 2.58 | 185.9 |
+| PHOENIXLTD | 2237.0 | Pullback | 51.0 | 1.32 | 39.2 | 2274.54 | 2120.03 | 2583.56 | 6.8 | 3.51 | 166.2 |
+| TITAN | 4742.0 | Pullback | 52.0 | 1.12 | 57.4 | 4781.94 | 4628.0 | 5089.82 | 3.2 | 2.46 | 523.5 |
+| INDIGO | 5545.0 | Pullback | 49.1 | 1.03 | 58.7 | 5558.09 | 5345.73 | 5982.81 | 3.8 | 2.47 | 462.2 |
 
 ## Watchlist (approaching setup)
 | Symbol | Price | RSI14 | Vol_x20d | Note |
 |---|---|---|---|---|
-| MSUMI | 42.71 | 64.7 | 0.55 | 0.8% below 20d high 43.07 |
-| ENRIN | 3429.0 | 64.0 | 0.49 | 2.5% below 20d high 3513.20 |
-| KFINTECH | 1015.0 | 63.4 | 0.56 | 1.3% below 20d high 1028.00 |
-| BHEL | 454.75 | 62.9 | 0.75 | 0.6% below 20d high 457.60 |
-| LTTS | 4525.2 | 62.2 | 0.86 | 1.9% below 20d high 4610.00 |
+| LT | 4290.0 | 64.8 | 0.84 | 1.6% below 20d high 4358.50 |
+| GROWW | 240.98 | 64.0 | 0.65 | 2.5% below 20d high 247.00 |
+| EICHERMOT | 8363.0 | 63.2 | 0.88 | 1.9% below 20d high 8525.00 |
+| NEULANDLAB | 22855.0 | 63.0 | 0.48 | 2.9% below 20d high 23525.00 |
+| CHOICEIN | 392.8 | 62.9 | 0.62 | 2.5% below 20d high 402.50 |
